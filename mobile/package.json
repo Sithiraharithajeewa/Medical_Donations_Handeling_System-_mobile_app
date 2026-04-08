@@ -1,0 +1,41 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "set ANDROID_HOME=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set ANDROID_SDK_ROOT=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set PATH=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\emulator;%PATH%&& node --max-old-space-size=4096 ./node_modules/expo/bin/cli start",
+    "start:tunnel": "set ANDROID_HOME=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set ANDROID_SDK_ROOT=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set PATH=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\emulator;%PATH%&& node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --tunnel",
+    "start:clear": "set ANDROID_HOME=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set ANDROID_SDK_ROOT=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set PATH=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\emulator;%PATH%&& node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --clear",
+    "start:tunnel:clear": "set ANDROID_HOME=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set ANDROID_SDK_ROOT=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set PATH=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\emulator;%PATH%&& node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --tunnel --clear",
+    "android": "set ANDROID_HOME=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set ANDROID_SDK_ROOT=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk&& set PATH=C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\LOQ\\AppData\\Local\\Android\\Sdk\\emulator;%PATH%&& node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --android",
+    "ios": "node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --ios",
+    "web": "node --max-old-space-size=4096 ./node_modules/expo/bin/cli start --web"
+  },
+  "dependencies": {
+    "@expo-google-fonts/plus-jakarta-sans": "^0.4.2",
+    "@expo-google-fonts/sora": "^0.4.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "8.6.0",
+    "@react-navigation/bottom-tabs": "^7.15.9",
+    "@react-navigation/native": "^7.2.2",
+    "@react-navigation/native-stack": "^7.14.10",
+    "expo": "~55.0.11",
+    "expo-blur": "~55.0.12",
+    "expo-document-picker": "^55.0.11",
+    "expo-font": "~55.0.6",
+    "expo-linear-gradient": "~55.0.11",
+    "expo-status-bar": "~55.0.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.4",
+    "react-native-gesture-handler": "~2.30.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.23.0",
+    "react-native-web": "^0.21.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "~5.9.2"
+  }
+}
